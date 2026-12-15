@@ -165,3 +165,11 @@ Place your raw footage inside `projects/<your-project>/raw/` and start chatting 
 ├── skills-lock.json        # Skill dependency lockfile
 └── LICENSE
 ```
+
+---
+
+## Acknowledgements
+
+The local editing pipeline (`scripts/`, `skills/video-editor-method`, `brand/` and `templates/`) is based on [**antigravity-video-editor**](https://github.com/guilhermelaz/antigravity-video-editor) by **Guilherme Lazarotto**, released under the MIT License. This project extends it with the extended skill library, token/model management strategies, the HyperFrames showcase, and the real case study.
+
+Third-party skills under `.agents/skills/` keep their original licenses and authorship, as listed in each skill folder and in `skills-lock.json`.
