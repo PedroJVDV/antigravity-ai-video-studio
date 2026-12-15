@@ -12,3 +12,6 @@ projects/*
 *.mkv
 *.wav
 *.mp3
+
+# Allow README demo media
+!docs/media/*.mp4

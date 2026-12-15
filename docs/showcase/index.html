@@ -1,0 +1,183 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Antigravity AI Video Studio — Showcase</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <style>
+    :root {
+      --bg: #070b14;
+      --panel: #0f1626;
+      --line: #1f2a40;
+      --text: #e8eefc;
+      --muted: #8a97b3;
+      --a1: #7c5cff;
+      --a2: #22d3ee;
+      --ok: #34d399;
+      --warn: #fbbf24;
+      --hot: #f87171;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--bg); font-family: 'Inter', sans-serif; color: var(--text); }
+    #root { position: relative; width: 1920px; height: 1080px; overflow: hidden;
+      background:
+        radial-gradient(900px 600px at 15% 10%, rgba(124,92,255,0.22), transparent 60%),
+        radial-gradient(900px 700px at 90% 90%, rgba(34,211,238,0.16), transparent 60%),
+        var(--bg); }
+    #grid { position: absolute; inset: 0; opacity: 0.12;
+      background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px);
+      background-size: 64px 64px; }
+
+    /* ---------- Scene 1: title ---------- */
+    #title-scene { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 28px; }
+    #kicker { font-family: 'JetBrains Mono', monospace; font-size: 26px; letter-spacing: 6px; color: var(--a2); text-transform: uppercase; }
+    #title { font-size: 112px; font-weight: 900; letter-spacing: -3px; line-height: 1;
+      background: linear-gradient(90deg, #fff 0%, #c9b8ff 45%, var(--a2) 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    #subtitle { font-size: 38px; color: var(--muted); font-weight: 600; }
+    #chips { display: flex; gap: 16px; margin-top: 18px; }
+    .chip { font-family: 'JetBrains Mono', monospace; font-size: 24px; padding: 12px 22px; border-radius: 999px;
+      border: 1px solid rgba(124,92,255,0.5); background: rgba(124,92,255,0.12); color: #dcd3ff; }
+    .chip.main { border-color: var(--a2); background: rgba(34,211,238,0.14); color: #bff4fc; }
+
+    /* ---------- Scene 2: demo ---------- */
+    #demo-scene { position: absolute; inset: 0; opacity: 0; }
+    #phone { position: absolute; left: 150px; top: 70px; width: 532px; height: 940px; border-radius: 56px; padding: 18px;
+      background: linear-gradient(160deg, #2a3350, #0c111d); box-shadow: 0 40px 120px rgba(0,0,0,0.6), 0 0 0 2px #2b3656 inset; }
+    #phone-screen { position: relative; width: 100%; height: 100%; border-radius: 40px; overflow: hidden; background: #000; }
+    #demo-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    #phone-label { position: absolute; left: 150px; top: 1024px; width: 532px; text-align: center; font-family: 'JetBrains Mono', monospace; font-size: 20px; color: var(--muted); }
+
+    #right { position: absolute; left: 790px; top: 90px; width: 1000px; }
+    #right h2 { font-size: 46px; white-space: nowrap; font-weight: 900; letter-spacing: -1.5px; }
+    #right h2 span { color: var(--a2); }
+    #right .lead { margin-top: 10px; font-size: 26px; color: var(--muted); }
+
+    #steps { margin-top: 30px; display: flex; flex-direction: column; gap: 14px; }
+    .step { position: relative; display: flex; align-items: center; gap: 24px; padding: 16px 26px; border-radius: 20px;
+      background: var(--panel); border: 1px solid var(--line); opacity: 0.25; }
+    .step .num { flex: none; width: 56px; height: 56px; border-radius: 16px; display: grid; place-items: center;
+      font-weight: 900; font-size: 26px; background: #1a2338; color: var(--muted); }
+    .step .txt b { display: block; font-size: 29px; font-weight: 800; }
+    .step .txt small { display: block; margin-top: 4px; font-family: 'JetBrains Mono', monospace; font-size: 19px; color: var(--muted); }
+    .step .tag { margin-left: auto; font-family: 'JetBrains Mono', monospace; font-size: 18px; padding: 8px 14px; border-radius: 10px;
+      background: rgba(52,211,153,0.12); color: var(--ok); border: 1px solid rgba(52,211,153,0.35); opacity: 0; }
+
+    #code { position: absolute; left: 790px; top: 878px; width: 1000px; padding: 20px 26px; border-radius: 18px;
+      background: #0a0f1c; border: 1px solid var(--line); font-family: 'JetBrains Mono', monospace; font-size: 19px; line-height: 1.55; color: #a9b6d3; opacity: 0; }
+    #code .k { color: #c9b8ff; } #code .s { color: #86efac; } #code .n { color: #fcd34d; } #code .c { color: #5c6a89; }
+
+    /* ---------- Scene 3: tiers ---------- */
+    #tiers-scene { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 44px; opacity: 0;
+      background: rgba(7,11,20,0.92); }
+    #tiers-scene h3 { font-size: 64px; font-weight: 900; letter-spacing: -1.5px; }
+    #tiers { display: flex; gap: 32px; }
+    .tier { width: 480px; padding: 34px 34px 38px; border-radius: 26px; background: var(--panel); border: 1px solid var(--line); }
+    .tier .dot { width: 18px; height: 18px; border-radius: 50%; display: inline-block; margin-right: 12px; }
+    .tier b { font-size: 36px; font-weight: 900; }
+    .tier p { margin-top: 14px; font-size: 23px; color: var(--muted); line-height: 1.45; }
+    #repo { font-family: 'JetBrains Mono', monospace; font-size: 30px; color: var(--a2); padding: 16px 30px; border-radius: 14px; border: 1px solid rgba(34,211,238,0.4); background: rgba(34,211,238,0.08); }
+  </style>
+</head>
+<body>
+  <div id="root"
+       data-composition-id="readme-showcase"
+       data-width="1920"
+       data-height="1080"
+       data-fps="30"
+       data-duration="24">
+    <div id="grid"></div>
+
+    <section id="title-scene">
+      <div id="kicker">Open-source · 100% local</div>
+      <div id="title">Antigravity AI Video Studio</div>
+      <div id="subtitle">Edit real videos by chatting with your AI agent</div>
+      <div id="chips">
+        <span class="chip main">Antigravity</span>
+        <span class="chip">HyperFrames</span>
+        <span class="chip">FFmpeg</span>
+        <span class="chip">faster-whisper</span>
+        <span class="chip">GSAP</span>
+        <span class="chip">Three.js</span>
+      </div>
+    </section>
+
+    <section id="demo-scene">
+      <div id="phone">
+        <div id="phone-screen">
+          <video id="demo-video" class="clip" src="../media/demo-highlights.mp4" muted playsinline
+                 data-start="4" data-duration="16.5" data-track-index="1"></video>
+        </div>
+      </div>
+      <div id="phone-label">Real output · 1080×1920 · 30 fps · 110.7 s</div>
+
+      <div id="right">
+        <h2>From raw voice-over to <span>finished Reel</span></h2>
+        <div class="lead">One chat conversation. Every step below ran locally.</div>
+        <div id="steps">
+          <div class="step" id="s1"><div class="num">1</div><div class="txt"><b>Transcribe</b><small>faster-whisper → 236 word-level timestamps</small></div><div class="tag">done</div></div>
+          <div class="step" id="s2"><div class="num">2</div><div class="txt"><b>Plan the timeline</b><small>7 questions auto-synced to speech events</small></div><div class="tag">done</div></div>
+          <div class="step" id="s3"><div class="num">3</div><div class="txt"><b>Compose motion graphics</b><small>HyperFrames + GSAP · kinetic word captions</small></div><div class="tag">done</div></div>
+          <div class="step" id="s4"><div class="num">4</div><div class="txt"><b>Sound design</b><small>procedural SFX (NumPy) + BGM ducking</small></div><div class="tag">done</div></div>
+          <div class="step" id="s5"><div class="num">5</div><div class="txt"><b>Preview &amp; render</b><small>HyperFrames Studio → deterministic MP4</small></div><div class="tag">done</div></div>
+        </div>
+      </div>
+
+      <pre id="code"><span class="c">// words_final.json  →  timeline.js</span>
+[{<span class="k">"w"</span>: <span class="s">"Será"</span>, <span class="k">"s"</span>: <span class="n">0.00</span>, <span class="k">"e"</span>: <span class="n">0.24</span>}, {<span class="k">"w"</span>: <span class="s">"que"</span>, <span class="k">"s"</span>: <span class="n">0.24</span>, <span class="k">"e"</span>: <span class="n">0.42</span>}, ...]
+{ <span class="k">num</span>: <span class="n">7</span>, <span class="k">q</span>: <span class="n">80.28</span>, <span class="k">w</span>: <span class="n">86.93</span>, <span class="k">a</span>: <span class="n">90.43</span> }  <span class="c">// question · wait · answer</span></pre>
+    </section>
+
+    <section id="tiers-scene">
+      <h3>Smart model routing: Low · Medium · High</h3>
+      <div id="tiers">
+        <div class="tier"><span class="dot" style="background:var(--ok)"></span><b>Low</b><p>Scripts, transcription, ffprobe checks, batch caption fixes.</p></div>
+        <div class="tier"><span class="dot" style="background:var(--warn)"></span><b>Medium</b><p>Rough-cut planning, standard motion graphics, 9:16 reframing.</p></div>
+        <div class="tier"><span class="dot" style="background:var(--hot)"></span><b>High</b><p>Storyboards, video reverse-engineering, shaders, hard debugging.</p></div>
+      </div>
+      <div id="repo">github.com/PedroJVDV/antigravity-ai-video-studio</div>
+    </section>
+
+    <audio id="demo-audio" class="clip" src="../media/demo-highlights.mp4" data-start="4" data-duration="16.5" data-volume="0.9" data-track-index="2"></audio>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    // Scene 1 — title (0 → 4s)
+    tl.fromTo("#kicker", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out", immediateRender: true }, 0.2);
+    tl.fromTo("#title", { opacity: 0, y: 40, scale: 0.96 }, { opacity: 1, y: 0, scale: 1, duration: 0.8, ease: "power3.out", immediateRender: true }, 0.4);
+    tl.fromTo("#subtitle", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out", immediateRender: true }, 0.9);
+    tl.fromTo(".chip", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.45, stagger: 0.09, ease: "back.out(1.8)", immediateRender: true }, 1.3);
+    tl.to("#title-scene", { opacity: 0, y: -40, duration: 0.5, ease: "power2.in" }, 3.5);
+
+    // Scene 2 — demo (4 → 20.5s)
+    tl.fromTo("#demo-scene", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "none", immediateRender: true }, 3.9);
+    tl.fromTo("#phone", { x: -80, rotate: -3 }, { x: 0, rotate: 0, duration: 0.9, ease: "power3.out", immediateRender: true }, 3.9);
+    tl.fromTo("#right", { opacity: 0, x: 60 }, { opacity: 1, x: 0, duration: 0.8, ease: "power3.out", immediateRender: true }, 4.2);
+
+    const stepTimes = [5.2, 7.6, 10.0, 12.4, 14.8];
+    ["#s1", "#s2", "#s3", "#s4", "#s5"].forEach((id, i) => {
+      const t = stepTimes[i];
+      tl.to(id, { opacity: 1, borderColor: "rgba(124,92,255,0.75)", boxShadow: "0 0 40px rgba(124,92,255,0.25)", duration: 0.4, ease: "power2.out" }, t);
+      tl.to(id + " .num", { background: "linear-gradient(135deg,#7c5cff,#22d3ee)", color: "#fff", duration: 0.4 }, t);
+      tl.to(id + " .tag", { opacity: 1, duration: 0.3 }, t + 1.4);
+      tl.to(id, { borderColor: "rgba(52,211,153,0.45)", boxShadow: "0 0 0 rgba(0,0,0,0)", duration: 0.4 }, t + 1.6);
+    });
+    tl.fromTo("#code", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out", immediateRender: true }, 6.0);
+    tl.to("#demo-scene", { opacity: 0, duration: 0.5, ease: "power2.in" }, 20.3);
+
+    // Scene 3 — model tiers (20.5 → 24s)
+    tl.fromTo("#tiers-scene", { opacity: 0 }, { opacity: 1, duration: 0.5, immediateRender: true }, 20.5);
+    tl.fromTo("#tiers-scene h3", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out", immediateRender: true }, 20.6);
+    tl.fromTo(".tier", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.5, stagger: 0.15, ease: "back.out(1.6)", immediateRender: true }, 20.9);
+    tl.fromTo("#repo", { opacity: 0, scale: 0.94 }, { opacity: 1, scale: 1, duration: 0.5, ease: "power3.out", immediateRender: true }, 21.7);
+    tl.to({}, { duration: 0.01 }, 23.99);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["readme-showcase"] = tl;
+  </script>
+</body>
+</html>
