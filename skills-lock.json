@@ -1,0 +1,2217 @@
+{
+  "skills": {
+    "ad-creative-testing": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "f02817380f4b4ad4d78146ed02333e6927addba15f5798270a0bd2e8a4d1ebf4",
+      "skillPath": "ad-creative-testing/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "ai-ad-compliance-check": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "6e592c6f9a1ce5db7aaeceb73a40d662dd9e072d75f4550ccc78f071e0b78aac",
+      "skillPath": "ai-ad-compliance-check/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "ai-parody-video": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "8e518fd4400a07b3d0dbcd6716d0358159753d0ab39191fbfbbf9347c6e2db6e",
+      "skillPath": "ai-parody-video/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "ai-ugc-ad-video": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "192f7c07b56fbe50e711ec882a66e66da779bf1a5b9fa5b1fa1224db69b9fb74",
+      "skillPath": "ai-ugc-ad-video/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "app-ui-mockups": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "759c0fd35cfbd06c883523a45ae6371c0992cd1de8e67896e839e0d72da3b9d0",
+      "skillPath": "app-ui-mockups/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "blender-code-film": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "9f925719204c1a79cc7c940469a2dd74e6b051304a601b76f2725a80208af380",
+      "skillPath": "blender-code-film/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "caption-styles": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "2313bbb4ffac4d73537d75261e69372d4717a40c4ca8dbb717d4c83ebb6baa2e",
+      "skillPath": "caption-styles/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "character-passport": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "8a5be9e33d5eedeb4488c8cdd0a45839a99dcc10385e714c74669b299bf9b903",
+      "skillPath": "character-passport/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "code-3d-explainer": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "078a2fe5128adfabab7206bc049744f5eba016ebcbf313e6e6f842b6b8ff55d0",
+      "skillPath": "code-3d-explainer/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "code-game-trailer": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "896b3c9269fdc8b4e9fc02c76b28d2c3979e08fecf01888658ef0f69bafc912f",
+      "skillPath": "code-game-trailer/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "code-path-traced-film": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "0d35b1bcb8d9ec063732e0dd90a7324757873149a84fb1255a1b6c9771f98e1c",
+      "skillPath": "code-path-traced-film/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "code-to-video-previz": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "1530ce5ec21e57f9e7432cc09ac7aeb09b4a9fc6090c62d855b97382004554ff",
+      "skillPath": "code-to-video-previz/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "ecommerce-video-ads": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "607c89a5588753710f2e78b491b3292a4e10590d2d5b748c3f49a0ad5316b72a",
+      "skillPath": "ecommerce-video-ads/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "ecommerce-video-edit": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "961e9537f1c48ed99a7c969f34715a23abf032931a185d171a01de85043ba9de",
+      "skillPath": "ecommerce-video-edit/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "edit-footage-with-code": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "b0ea4a56c60dc57cd2439c84eb96d2b206b0e0c8b5b150d793d1e43556961785",
+      "skillPath": "edit-footage-with-code/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "find-movie-clips": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "838e87eb1e5e792d863c78e1275b7461be59af7e4dff54a5ffdd5f6e32537322",
+      "skillPath": "find-movie-clips/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "find-references": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "4adb7365ab688680fa5c96f2650621d366d77f7c21b41ec69569623c2a0c85aa",
+      "skillPath": "find-references/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "flux-3-1-image": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "3e842c5fc7d264c64bf81fd20796de3dce5f37ec9f5328d1c2c7e44ce491b2f6",
+      "skillPath": "flux-3-1-image/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "footage-effects": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "fd437f6ee642437aee77cbe89529733b016cd4220f8c731641488fa82a740b79",
+      "skillPath": "footage-effects/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "gpt-image-2-6": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "101bb5f268319e2f1f942bca174d1acb86e2d6d2013ae29fc7c8f258f81e64da",
+      "skillPath": "gpt-image-2-6/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "gpt-image-gif": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "cea92cc1731b000ac5589e2553d221aff174364777d6c609b85ae1788d88f0f9",
+      "skillPath": "gpt-image-gif/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "gpt-image-markup-edit": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "29ee09460b408e6e030c960f1a88038f3ef84d53d43fc3a239c7fd5bff515152",
+      "skillPath": "gpt-image-markup-edit/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "gpt-image-sprite-sheet": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "08ee36a19de0d8f85145a18c38f3b5d462965d7d6d4651d5320253c44b321e27",
+      "skillPath": "gpt-image-sprite-sheet/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "gpt-image-sticker-pack": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "a2ea5a0eb6da333682fc61e874c40c9161dffa96b5be784d500b105b1662dc54",
+      "skillPath": "gpt-image-sticker-pack/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "happy-wan": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "ff9227342a2aaf69c403d72390aaa650331912d6a4304a649ebb3a3753f16a5c",
+      "skillPath": "happy-wan/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "how-to-make-ai-video": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "9319d2d1f06c6eae763e70630bdefc6d1aaa036554164f792647213a3ceb9c40",
+      "skillPath": "how-to-make-ai-video/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "kinetic-type-art": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "1dfc53633b64ec640e4775817f6cab93f133a31b0b61bbec056e65cf905015ae",
+      "skillPath": "kinetic-type-art/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "kling-4-action-montage": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "c084848224b56eb14976dc64065f91dcad09c21240c8c83db98ca60516e71a9c",
+      "skillPath": "kling-4-action-montage/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "kling-4-keyframe-film": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "aaec09a0a25727cb8007574f2c176cbf25d306f268718f8c4552d38b591388d3",
+      "skillPath": "kling-4-keyframe-film/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "kling-4-prompting": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "6f2f098d86b0eb7c48130feaa091f31f1d42e6e22cf9d156d4492cbf010cbbaf",
+      "skillPath": "kling-4-prompting/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "make-a-woke-profile-with-chatgpt": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "2894082def4cf8da843e2485e98c1ae399b31208c205a2cb3d3748f6bf9e6dfc",
+      "skillPath": "make-a-woke-profile-with-chatgpt/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "maps-and-data-motion": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "eb32676c98a72b4e468f53ac725bbe729b7dc46f2850725f1f0448e476a6dc15",
+      "skillPath": "maps-and-data-motion/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "media-download": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "5b128710d87404e26769052eee0ef9f1fae2e60d1c224532be5ea284823ea51a",
+      "skillPath": "media-download/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "media-judge": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "348cd748d9cd530cc9890b05e60a96af6441eec2f5d8f4b8eec2140fc81ffe8c",
+      "skillPath": "media-judge/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "model-split-screen": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "2ffd7359569958ba6a80914ba0992debfd41255d431b2b6947c4b28caa42b1dd",
+      "skillPath": "model-split-screen/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "motion-formats": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "474844373ecd599a79916a48b670f5c7fb240cd0ec865c906ced108798cd85ac",
+      "skillPath": "motion-formats/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "multi-angle-monologue": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "d16245a41afb85a62233a34073a7c052c6d2a24d8764a0ade04e7cda13125442",
+      "skillPath": "multi-angle-monologue/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "paper-shaders": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "52e24c2a8ac9f975bcd1fe39eb93692d6ca14c5332366371445bd26d08f3412d",
+      "skillPath": "paper-shaders/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "product-photo-to-video": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "32414da487eb08da7dac232d47a5b212e6b0af491c7b1b8479b19d3a6a83fae4",
+      "skillPath": "product-photo-to-video/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "product-video-hooks": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "65e248f141061064ec9e9f509fb6196fe320b5c7451efd7e8cde6c8eb7b0e6f0",
+      "skillPath": "product-video-hooks/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "rea-video": {
+      "commit": "658aa6952c7118139d9d50789a7e78381a2c8556",
+      "computedHash": "d0c8be1eeb4cd3280e3a1fbbdcc919e959c4d3b5b4c7a2e08b7f30473bcd7e24",
+      "skillPath": "skills/rea-video/SKILL.md",
+      "source": "JuneYaooo/rea-video",
+      "sourceType": "github"
+    },
+    "remotion-best-practices": {
+      "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+      "computedHash": "c19ef36c4ed94874ad98d846e01c9a16a996601e73f37ac473fd0e2e0f293b01",
+      "skillPath": "skills/remotion-best-practices/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-captions": {
+      "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+      "computedHash": "d7d5b98b7f31c10030fe8e4056bfd149632e61b126cf7f34f714a5d2add6ad51",
+      "skillPath": "skills/remotion-captions/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-create": {
+      "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+      "computedHash": "869d291c629c9a1690f87cbafee7b22ab67f58ed845a82fcaabf1553ff906139",
+      "skillPath": "skills/remotion-create/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-docs": {
+      "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+      "computedHash": "4029e1222ffd4135e68835266470b81995b0fcf4bcdf81b69e642d997f3ea93b",
+      "skillPath": "skills/remotion-docs/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-elements": {
+      "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+      "computedHash": "f337be66b60e62f681b6327aa06b80c4ed7cf634c06f05e0be8c97858346c661",
+      "skillPath": "skills/remotion-elements/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-interactivity": {
+      "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+      "computedHash": "2bd281e847de7ca65a47167852d27e4e19f2d6d7b16e4a08ea93fddba79ffb1a",
+      "skillPath": "skills/remotion-interactivity/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-license": {
+      "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+      "computedHash": "59c6f12ca0d01e60260083461ea0b89e3c47905db206fae7d08d5736b86db98f",
+      "skillPath": "skills/remotion-license/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-maps": {
+      "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+      "computedHash": "6db24416b61dac8ce649da48ca855c20cfb62588a9f89cca77b00c4858019002",
+      "skillPath": "skills/remotion-maps/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-markup": {
+      "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+      "computedHash": "20d7d176332a97bc9725db12ee05d864cefb2e002638e6a5287138f7bea243bd",
+      "skillPath": "skills/remotion-markup/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-multimedia": {
+      "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+      "computedHash": "20fe1a375bfabf381b72eda929507aa53228bbc86efef4e9ce750ea7807b2d36",
+      "skillPath": "skills/remotion-multimedia/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-render": {
+      "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+      "computedHash": "e78d162d6912c9bf8087ad642c52ee66d0b0d4efea326cf936a7774bf88e3f17",
+      "skillPath": "skills/remotion-render/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-saas": {
+      "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+      "computedHash": "3106da684231ebe87cc46d9a9fe0cffbceecb83347c63d6853a52ffee0e75172",
+      "skillPath": "skills/remotion-saas/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-studio": {
+      "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+      "computedHash": "91697e819ddc21fb3f59f065bffafc511415883f5a3d7decd6d16d352c3a7ac2",
+      "skillPath": "skills/remotion-studio/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-upgrade": {
+      "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+      "computedHash": "acd1eb727f7ff46df50422b1aeac52582d4991b5a910559dde082c43cc898a7f",
+      "skillPath": "skills/remotion-upgrade/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "rough-cut": {
+      "commit": "ade6f091b7907847dc26ae2e56f58833c8fa886c",
+      "computedHash": "024f6272accd3e3cbcfb761c927097d724fff78138c0167443f5d1ae1881ac86",
+      "skillPath": "SKILL.md",
+      "source": "matt-j-penny/rough-cut",
+      "sourceType": "github"
+    },
+    "scenario": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "4757409a2de308a7a86daea171e3ed0cc2dea88be7c366006ced2a3edfc72d56",
+      "skillPath": "skills/scenario/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-3d": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "ad9e0828fa4a93585212a7fb6d9cf96e66255c960407e83ac3cae44ae592bf27",
+      "skillPath": "skills/scenario-3d/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-3d-worlds": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "9a2d3d5dd1d5b1464421e1d50aff62ecec0ef9d5213b81fe3b20ad0a964a93a2",
+      "skillPath": "skills/scenario-3d-worlds/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-3dsmax-animation-rigging": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "b8cfa78ecf2c9433ef34233a5988910831303cc1ab6aff9e998a3fce7c15f0ec",
+      "skillPath": "skills/dcc/3dsmax/scenario-3dsmax-animation-rigging/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-3dsmax-archviz": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "cf80f6ca2b9ce42a23fb4de0da011c39473e1cb7405f6c121b867916fe51d554",
+      "skillPath": "skills/dcc/3dsmax/scenario-3dsmax-archviz/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-3dsmax-expert": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "d7d2a5b57ec369144ffc8dc9500cf3cb2fbb8c6f5e083d3dc585c10256e4e9c0",
+      "skillPath": "skills/dcc/3dsmax/scenario-3dsmax-expert/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-3dsmax-fx": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "0f7e769caf4a8c05b62883695b621b3923ed5d2cd309dee2915db7b8c1980fd4",
+      "skillPath": "skills/dcc/3dsmax/scenario-3dsmax-fx/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-3dsmax-game-assets": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "c94acb45e31a236775933793fdd010306891bb175b0f4f0ba0979b2dfd49f88e",
+      "skillPath": "skills/dcc/3dsmax/scenario-3dsmax-game-assets/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-3dsmax-generation": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "62a790fb8e108deaf1362811fcaaf6c752070750730eaa116d7a832f37629e72",
+      "skillPath": "skills/dcc/3dsmax/scenario-3dsmax-generation/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-3dsmax-lighting-rendering": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "3128b325d841a18993cf923f613ce2d63918b9bfc117700be38e64b054194400",
+      "skillPath": "skills/dcc/3dsmax/scenario-3dsmax-lighting-rendering/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-3dsmax-materials": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "d6e4c32e652f5d83c8fa74a68ae698aaa715c4a5b2aa83b965937011bfe50c1c",
+      "skillPath": "skills/dcc/3dsmax/scenario-3dsmax-materials/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-3dsmax-modeling": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "037d65980d3de184f923a0703ac012bc9cd50ee420f08185b047fd4e989fbec7",
+      "skillPath": "skills/dcc/3dsmax/scenario-3dsmax-modeling/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-3dsmax-scene": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "c2dca20f5a691e28179dc51b03f443d06ff6ad7198ee64c7166ab8f2a04f8774",
+      "skillPath": "skills/dcc/3dsmax/scenario-3dsmax-scene/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-3dsmax-scripting": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "ee0782c32bcce4bbaaeb50a92557045f712bd530358b0a18b48ae3ca3477bdbc",
+      "skillPath": "skills/dcc/3dsmax/scenario-3dsmax-scripting/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-3dsmax-uv-baking": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "d08c2cd149311910cdb3529399758ae58ea313ec6e32adfa866fe8954e3a759c",
+      "skillPath": "skills/dcc/3dsmax/scenario-3dsmax-uv-baking/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-ace-step": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "9c5c72df0f498ad8ecd2e79524db63837f6e0bb920911679338d50bb3d98a625",
+      "skillPath": "skills/scenario-ace-step/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-ad-variants": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "5bd97f5d1377cc460b2f2462729fe2ecc9a59f652d6e1b9ed7389bf16676b5b3",
+      "skillPath": "skills/scenario-ad-variants/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-admin-analytics": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "07826de7c08db9d6967c6b6f4ddb2e9023927d3c63e758cf25b2bc1702846bc7",
+      "skillPath": "skills/scenario-admin-analytics/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-after-effects-3d": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "bc1c8dfc2b00469fbf93142e43bf6ba6aa4aad69c75a7b2c2b77a238e8b7a52c",
+      "skillPath": "skills/dcc/after-effects/scenario-after-effects-3d/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-after-effects-animation": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "3946c0827770153e69b814cbc9eaf5070cf4f825bf2ed5691e45ffe8561716d1",
+      "skillPath": "skills/dcc/after-effects/scenario-after-effects-animation/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-after-effects-character-rigging": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "e964d2b719ecf51deadaa0e52af4f15e5f45cf10a8c905b0fe5312e34a91ab85",
+      "skillPath": "skills/dcc/after-effects/scenario-after-effects-character-rigging/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-after-effects-color-delivery": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "b0a7d6ba762f6380d3449d16b6f629c5349189face3cff5e831c4dcb9b791e31",
+      "skillPath": "skills/dcc/after-effects/scenario-after-effects-color-delivery/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-after-effects-compositing": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "409b12cdcddf4dd870f790b34016bcc2042dfce526bf32c0afe0614c324e5718",
+      "skillPath": "skills/dcc/after-effects/scenario-after-effects-compositing/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-after-effects-expert": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "6d460df2b67776ad9ded0ff1a43b9e76e65705eb198fc922cc21a81eff3cb5f5",
+      "skillPath": "skills/dcc/after-effects/scenario-after-effects-expert/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-after-effects-expressions": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "04c33bf6c268465ef644bc6681130882c12dbf98ecbae99838e3792b6bcd0b2e",
+      "skillPath": "skills/dcc/after-effects/scenario-after-effects-expressions/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-after-effects-motion-production": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "6b0bb0bc28c883529e54d6e2f046c5c2ca63c7b79736286d27573e9bfe5bc6b4",
+      "skillPath": "skills/dcc/after-effects/scenario-after-effects-motion-production/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-after-effects-project": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "d7d29801017d401547b6e584bf750c985132f7d3c42ef9c1c0f09708e1322fff",
+      "skillPath": "skills/dcc/after-effects/scenario-after-effects-project/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-after-effects-scripting": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "75156077018121fc121d832303c29534e438f9312031d3229f2e265c28c14d8f",
+      "skillPath": "skills/dcc/after-effects/scenario-after-effects-scripting/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-after-effects-shape-layers": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "886de03e79aa1e04646e2850b3e0cac96c0174a7bc3f181e4d9e2d03ed9bc0f3",
+      "skillPath": "skills/dcc/after-effects/scenario-after-effects-shape-layers/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-after-effects-tracking": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "171b5a9f8ee7830e9247c2217f80e7c858cf8fd65d4d254ec6c38fd0a4c1a47e",
+      "skillPath": "skills/dcc/after-effects/scenario-after-effects-tracking/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-after-effects-typography": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "fec5cfc5d44650ab1ce7ae5815fa0eb369cf97480d20b9b70c97c620a469b4a1",
+      "skillPath": "skills/dcc/after-effects/scenario-after-effects-typography/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-after-effects-vfx": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "9186080fd3285616b4f7528c490f07f6bd7cecc1ea43c15499b69fc12e0ffbd9",
+      "skillPath": "skills/dcc/after-effects/scenario-after-effects-vfx/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-asset-analysis": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "b085669c3edc939055015c7418d5d5d2b8047953a4854bb5fbac77f2db34d997",
+      "skillPath": "skills/scenario-asset-analysis/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-audio": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "17d1b3b1fc9ddf56e9e077874fde3c510c378b990594b84f282c53e9ec14a2da",
+      "skillPath": "skills/scenario-audio/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-blender-2d-animation": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "976c9f8d4dfe26ee80a3a1c4196c1cd5236fc47d1fcb39cec1416753eb00a688",
+      "skillPath": "skills/scenario-blender-2d-animation/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-blender-animation": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "6376bc63c8a1f456ea9920aea423e7154aa3ad61821db622d2cb6ae173b8f80f",
+      "skillPath": "skills/dcc/blender/scenario-blender-animation/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-blender-blockout": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "a5efbf4162cc0b76d97d15abd1460bc716ae06c834c963981c265c045d35fcf0",
+      "skillPath": "skills/dcc/blender/scenario-blender-blockout/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-blender-expert": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "a81fac9a8fb27e0dc270e9bee06af1f8d72e8bbedb7dc40b4cc95a97f6800f21",
+      "skillPath": "skills/dcc/blender/scenario-blender-expert/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-blender-export": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "38a2765d0eae942f0b31a33848487275d9a8006e4374e881b191dcaebc689765",
+      "skillPath": "skills/dcc/blender/scenario-blender-export/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-blender-geometry-nodes": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "8d16142a916e88cebd687e505527c14977f149c3a4e15db36fed63a6375481ab",
+      "skillPath": "skills/dcc/blender/scenario-blender-geometry-nodes/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-blender-grease-pencil": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "943271dc049fa1e0d4cfd5709c39c0cf25ad5fbe518f3f411695c7ee31266d2f",
+      "skillPath": "skills/dcc/blender/scenario-blender-grease-pencil/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-blender-hair": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "148ca908ae44da9a48f852b9c33baf9a736535034abfbf42c2ffda06aab3de07",
+      "skillPath": "skills/dcc/blender/scenario-blender-hair/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-blender-hard-surface": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "4db498df8fc9144b14cc5951fb2ff397e7329d382b364d365b05fb59d4dc81b3",
+      "skillPath": "skills/dcc/blender/scenario-blender-hard-surface/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-blender-lighting-rendering": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "85afccb3effe44b3cdb6829a95b9bcefa03bb670eacf37d943efd45e9e51cf2d",
+      "skillPath": "skills/dcc/blender/scenario-blender-lighting-rendering/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-blender-previs-storyboard": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "36f1e3cf92e6b2fc2892036e4a14b11090ca6f25abed1d59f5927cf844f40bb5",
+      "skillPath": "skills/dcc/blender/scenario-blender-previs-storyboard/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-blender-retopology": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "26122486d228c1fb2710b9abe362200253969e88e8b1113ce6898ac839e88b01",
+      "skillPath": "skills/dcc/blender/scenario-blender-retopology/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-blender-rigging": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "9a9134a78245a1f921f9272bf9bcd9c0c4b156f59d43600fd50712017cbb7d13",
+      "skillPath": "skills/dcc/blender/scenario-blender-rigging/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-blender-sculpting": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "359e857f4c3aed3b759df0baee4b2052dfa01ca3f02de33328a75a9b5daeb35c",
+      "skillPath": "skills/dcc/blender/scenario-blender-sculpting/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-blender-texturing-shading": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "a7bb218825bf10c20b699d33ae3c3119eebdce723e6a068991fd069120e5e8dc",
+      "skillPath": "skills/dcc/blender/scenario-blender-texturing-shading/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-blender-uv-baking": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "a77a60fdde46873f179033208f3fcf34e7f1f4161a1a8f35560bddf15581760f",
+      "skillPath": "skills/dcc/blender/scenario-blender-uv-baking/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-brand-kit": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "ca46c77ae5ab85a5c3a1776009e089a97005f7057dd1731c337d4378a6d6783b",
+      "skillPath": "skills/scenario-brand-kit/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-caption-studio": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "938d6b66303c4ae780e7ba1bce88b166cfbca3042efb643243381d4669363fe2",
+      "skillPath": "skills/scenario-caption-studio/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-chatgpt-pet-create": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "0b472729b2a060d7b7acb02c15816d400910a2e34677b947a3380b726e6a65f6",
+      "skillPath": "skills/scenario-chatgpt-pet-create/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-chatgpt-pet-update": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "fb348a076ea646b51c2296ba925eff6ce9e35660ec0784dc9242f520e538afdc",
+      "skillPath": "skills/scenario-chatgpt-pet-update/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-comic-creator": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "eeb764e0f0d4645b5d5913f1e0acc352c46815230de60de2e308e645ba5a5952",
+      "skillPath": "skills/scenario-comic-creator/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-consistency": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "f2f4cf1e633a26b6e760ea3620cfe91582a81a623db4582dbf3c0929389a3083",
+      "skillPath": "skills/scenario-consistency/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-delete-restore": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "e509cf9ee2bdd87fd5a31e5b4fd1e0d468974e836009952c07c4a31240cbad3a",
+      "skillPath": "skills/scenario-delete-restore/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-elevenlabs": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "01f2687b3c5c28c516b20d22723e9d17dc700df59b269a308bee8f3446c295fb",
+      "skillPath": "skills/scenario-elevenlabs/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-fan-cam": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "2822f2afe7e1d29baf7aa063835c53c5dbdf31b3aecd557e491a20aad306f14b",
+      "skillPath": "skills/scenario-fan-cam/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-formats": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "2d7775a6ef5c4fd8d21a5caf69fd930225ecaf611b87ad4a07584d770766a94b",
+      "skillPath": "skills/scenario-formats/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-game-assets": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "cc0ed6966d4113af216a28e08bf91b4473ea91160b7ceb5352d16e3ace0c402d",
+      "skillPath": "skills/scenario-game-assets/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-game-ua-ads": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "11fc37e56ef09e11e24d913a311e8f45aff77424c026a0dde956140f6899ba43",
+      "skillPath": "skills/scenario-game-ua-ads/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-gemini-image": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "7d9ccb98b68978314d7827c09a5b9bc0540994c544d126abe04157f2314bafe4",
+      "skillPath": "skills/scenario-gemini-image/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-gemini-omni": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "bf41cb1c452784bb6dfdc3a3ed569ee0ebd614f0d4c387f8c18f00c47e27a38d",
+      "skillPath": "skills/scenario-gemini-omni/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-godot-2d": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "62b4049e2d036149776d1fa1020f713979011194f5f4b7d0b12325cb8f332afe",
+      "skillPath": "skills/game-engines/godot/scenario-godot-2d/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-godot-3d-world": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "0d1443bfd2449d783a9c8d30dcd9ad2e51955d73c9e7fcc2351faef2edeacec5",
+      "skillPath": "skills/game-engines/godot/scenario-godot-3d-world/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-godot-animation": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "7660dd446e969bb5f6b5b787e1b124778a8e234d4c6b0cacfbeda9f49d811709",
+      "skillPath": "skills/game-engines/godot/scenario-godot-animation/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-godot-architecture": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "a347e5e379aa90f30ad46666e21d47fcafbcd1c49df29965358b0b41540b3ca3",
+      "skillPath": "skills/game-engines/godot/scenario-godot-architecture/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-godot-audio": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "5a50fb0a44ed9984ab927f270805ee9bf2f1f7162b7cf352313924d5373eea16",
+      "skillPath": "skills/game-engines/godot/scenario-godot-audio/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-godot-expert": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "1ad3879c1acd9fe0340362847b0f8cad3e1a022a538fb72d0e781027e340b4a6",
+      "skillPath": "skills/game-engines/godot/scenario-godot-expert/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-godot-gameplay": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "75a3d95de0dc7ba062667d2e6842809b4395be9db9cecd7f9935df7fd1d963d3",
+      "skillPath": "skills/game-engines/godot/scenario-godot-gameplay/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-godot-multiplayer": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "7cdcd01c2e49315e119abd2057c654e7ee3f08f6a1806a5b03e8a75e44f1c3e7",
+      "skillPath": "skills/game-engines/godot/scenario-godot-multiplayer/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-godot-performance-export": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "1efe74314d07099405b6b17eac931e981e0b1bfc7e80470a872c97bba6b0a8f0",
+      "skillPath": "skills/game-engines/godot/scenario-godot-performance-export/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-godot-pipeline-automation": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "132127ff4ec30f2f50dfab6cfe7076401f9bf5ee9d43b459c9c246f33900f5e0",
+      "skillPath": "skills/game-engines/godot/scenario-godot-pipeline-automation/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-godot-rendering-lighting": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "15d4fc071984c222259147eb33814bbef464f368577f2bce6eb0935077327467",
+      "skillPath": "skills/game-engines/godot/scenario-godot-rendering-lighting/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-godot-shaders": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "12167e6e093379064b88e8cc91f9a60aa6c1294993303799bfef98927e2234f2",
+      "skillPath": "skills/game-engines/godot/scenario-godot-shaders/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-godot-ui": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "1bfe6d51bf3f1e70a8db857c5376c5599c88366bba912e1ba69d8edb39b9a968",
+      "skillPath": "skills/game-engines/godot/scenario-godot-ui/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-godot-vfx": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "14559815ae52257a62c91b002703b6a49904e41b9434adaa525234362fd325e0",
+      "skillPath": "skills/game-engines/godot/scenario-godot-vfx/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-gpt-image": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "4d278d19800cbce636eede6c17c88d9f26b6658d16490ea706e47787d7303c6f",
+      "skillPath": "skills/scenario-gpt-image/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-grok-imagine-image": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "e1ad96143fde61ae95c1e7f0e86ffd7de39eb9c30ed78d053e30198f990afd9c",
+      "skillPath": "skills/scenario-grok-imagine-image/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-grok-imagine-video": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "1c18a029279bf721f541867599220506cbcfcf6d361ab6473776edbe7d3602bb",
+      "skillPath": "skills/scenario-grok-imagine-video/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-happywan-films": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "a831add569a5e872a5ba3f2ee4174057ec9fe34388e7308ca82bd9ae51f81c34",
+      "skillPath": "skills/scenario-happywan-films/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-identity-library": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "ff34060886dfbaad9542f95f1a1fa8dd9da098550cee5483b96920d8004813df",
+      "skillPath": "skills/scenario-identity-library/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-ideogram": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "867a99ac7805041d270a4a1f2ffcc78f439dc8b050607bd5a86baf48eda4d509",
+      "skillPath": "skills/scenario-ideogram/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-image": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "b294a859f3d0fcc9fb52eb991020260c820596d110628cae068143b88168462d",
+      "skillPath": "skills/scenario-image/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-image-editing": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "c6e3bdb3a02c5eb60f38f433c597dc0860131bbae78cdba9876eca1617420a30",
+      "skillPath": "skills/scenario-image-editing/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-inspiration": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "d954a9432cb2addc72e66821004da78590dd143b6b96b632f599960ebc1a08d8",
+      "skillPath": "skills/scenario-inspiration/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-kinetic-film": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "585d851b923416c1aae012325802a7e65aaf287b22891ede553d8e28e117d30a",
+      "skillPath": "skills/scenario-kinetic-film/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-kinetic-music-video": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "1c5c6d11dcd56c6c2e6ab65f1b9d7223b19d07d3adef50e07cec862925962877",
+      "skillPath": "skills/scenario-kinetic-music-video/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-kling": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "f888495649e8776f8ad286aa3dca28ec0160d95ba80c099a1788fa142ec8698a",
+      "skillPath": "skills/scenario-kling/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-luma-image": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "4dd21613dd2afbd54e1df9d104a44ab7852f986fbadb0ffa2f61ceee252191c9",
+      "skillPath": "skills/scenario-luma-image/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-luma-video": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "36e57f96a83e5ba54b1a0abd7edfe32275e675512979dc5be8d525b5e27c67a6",
+      "skillPath": "skills/scenario-luma-video/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-mai-image": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "a12cea00edb223f6871e3e81b19b9612a817293f275de622313eb2b17b9ab15f",
+      "skillPath": "skills/scenario-mai-image/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-mangaka": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "8e88db1aa62c07d1848749cf467104aced5d15397d0fd9949401aa70447b57f0",
+      "skillPath": "skills/scenario-mangaka/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-maya-animation": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "ca598330d7542f3c3891b5c3a04ea95eb162852c7ef4e65197a2b341134cccc5",
+      "skillPath": "skills/dcc/maya/scenario-maya-animation/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-maya-deformation": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "7560618a2d418efd5dd07de5e5b5e2fbaff5ebf5d6ca82f0b8a162902d3dd69b",
+      "skillPath": "skills/dcc/maya/scenario-maya-deformation/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-maya-expert": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "29172d957cda3b92601d938f67a3f25aa3d7b948015c86d228922bb3a2fd245a",
+      "skillPath": "skills/dcc/maya/scenario-maya-expert/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-maya-fx": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "3702697de3e10d605afe6f645a6412ae9194cfbcd532ec7546853b17bcf136a7",
+      "skillPath": "skills/dcc/maya/scenario-maya-fx/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-maya-groom": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "ad729ca57b3bb6d60a670f9c850ed78081f02384cec07ec1f44c2c8fcd82c3f8",
+      "skillPath": "skills/dcc/maya/scenario-maya-groom/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-maya-lighting-rendering": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "6c0dda7a9693c219990246bfd5f116023e3110a06167e9e8023795c3970d2555",
+      "skillPath": "skills/dcc/maya/scenario-maya-lighting-rendering/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-maya-lookdev": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "53299eba11219b565204ee7d8a2db57b351e19aeaf95c1a1b475ae4cbabd2c80",
+      "skillPath": "skills/dcc/maya/scenario-maya-lookdev/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-maya-modeling": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "d00bbc0fc02ef88feab66622725ce124c15cac97b2b32ecbc31d1b6e0a46301c",
+      "skillPath": "skills/dcc/maya/scenario-maya-modeling/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-maya-pipeline-scripting": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "c61943ad1808771e9e45aaaea1d0fc1fc6bf977949324df9972b5764cc94dd4b",
+      "skillPath": "skills/dcc/maya/scenario-maya-pipeline-scripting/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-maya-retopology-uv": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "904f49d793950ca2149347b6b38767092700a4dcf134de1dc55cda2d6c1b4a7d",
+      "skillPath": "skills/dcc/maya/scenario-maya-retopology-uv/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-maya-rigging": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "bbcfbcb5d5bca709358db85bab4dfd2f13780f7d987435440ac70795084071b3",
+      "skillPath": "skills/dcc/maya/scenario-maya-rigging/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-meshy": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "6cee5440746c6a77011d6587347fe2324509d948af1274636549da81db7b0a5b",
+      "skillPath": "skills/scenario-meshy/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-minimax-music": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "d5a664bbe50bc25acef43e0f1d430982cfbd8d8e76dbaaa7c4c8dc387eb7f0fc",
+      "skillPath": "skills/scenario-minimax-music/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-minimax-video": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "d1405489b8f7075eb31874df0604810043e109bcf7e8016ef29d91834ec71373",
+      "skillPath": "skills/scenario-minimax-video/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-model-comparison": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "61cf6af884a07347de89e39c2835d7dd70b049bee286ba075f27a1fdc84701e0",
+      "skillPath": "skills/scenario-model-comparison/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-model-training": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "83a5147a692ad02c284a512e94203cb0532f9c6ae43b723d5bdff890f1597594",
+      "skillPath": "skills/scenario-model-training/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-moderation": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "635362f07a64decedbfdd86eacb6e4a9162b9105e53c00ef674fd3b7a0b1407b",
+      "skillPath": "skills/scenario-moderation/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-motion-loops": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "96bd3188d708eee830ce7a500bd610b71147654cf1e65fc8fe2a0aadd6b62d6c",
+      "skillPath": "skills/scenario-motion-loops/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-multi-reference": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "eb6f400ac2cd2743405e8439c6de957b860e52f87cdcc9e83eee1490d4eee7bf",
+      "skillPath": "skills/scenario-multi-reference/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-orbit-views": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "7844a463651db5734faecb287f61340d558bf3938ec5cf955a65738e3f7e47f3",
+      "skillPath": "skills/scenario-orbit-views/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-patina-retexture": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "53768b70ac8a4de77e0893c6cece6f41dbbac5a8668ed34d579ea71d301e7e22",
+      "skillPath": "skills/scenario-patina-retexture/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-playable-ads": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "430aa15d8bf24d0b34980aca9b7146d05adf568804dbf183f8faaca4b54e479b",
+      "skillPath": "skills/scenario-playable-ads/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-product-shots": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "a90fc77a17071a584459682576d075b47dc5ad178cd1308fc4beec36e125400d",
+      "skillPath": "skills/scenario-product-shots/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-quality-gate": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "5d6800c401d1ae7e501d4194494b777c9d48a262c61ac9cf403879bbecd9581e",
+      "skillPath": "skills/scenario-quality-gate/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-reel-recast": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "45c3ed5b77ac0486bf54fcc5aa89371d159f1b2b0daf7ed7fed7d16f63247e0f",
+      "skillPath": "skills/scenario-reel-recast/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-refine-loop": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "7d417da1fcf623689277dce42cdb5289357fecd5f5845fab76be55d4a40fccb3",
+      "skillPath": "skills/scenario-refine-loop/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-report": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "6939b387ab27f519d3d0c1ace7c1c943b9da14fd94c0188809b816061a59c43a",
+      "skillPath": "skills/scenario-report/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-reve": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "be98e2144d1173081c5532c0780a072ed9ce871e18c44050d11fa69d32df40af",
+      "skillPath": "skills/scenario-reve/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-roblox-animation": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "85422467dfee4149344658ab3e8ff83c21560c434cad40221f591951a27b7f57",
+      "skillPath": "skills/game-engines/roblox/scenario-roblox-animation/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-roblox-architecture": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "477d5bff87731f670ea28dc09eb5970f7c5999d14bab88c98323e8ac0687d7f6",
+      "skillPath": "skills/game-engines/roblox/scenario-roblox-architecture/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-roblox-assets": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "3fd99ed4ad29b8485861630be64b95570854329291113250031ae9a337d68650",
+      "skillPath": "skills/game-engines/roblox/scenario-roblox-assets/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-roblox-data": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "5142ab5c596dc3eefeb5daa6a11f02d27e064b1fc133f0718e5bae5f228fb737",
+      "skillPath": "skills/game-engines/roblox/scenario-roblox-data/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-roblox-environment": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "051e0143efc1e893bdc33f97683719a2437071e2aa8ad2757a108ffe26f0d144",
+      "skillPath": "skills/game-engines/roblox/scenario-roblox-environment/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-roblox-expert": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "2b472b5a02e3e73837389645e5d194248f18b6e8de957128b812b32ce0edf14e",
+      "skillPath": "skills/game-engines/roblox/scenario-roblox-expert/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-roblox-gameplay": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "200147283febbf4588335f39197435043ee841262d21667ef70621fdd89527cd",
+      "skillPath": "skills/game-engines/roblox/scenario-roblox-gameplay/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-roblox-luau": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "cb0a652c151c3bb2cbf301318cb998d34897cd690a57a3b3ec3e68caa1469454",
+      "skillPath": "skills/game-engines/roblox/scenario-roblox-luau/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-roblox-monetization": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "88b6af925ab45eb4f7139334b03b90605edfd73b82b46103927a740f1663985f",
+      "skillPath": "skills/game-engines/roblox/scenario-roblox-monetization/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-roblox-networking": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "440501636bf36ad9fc5eab9d10d78f564d898dafc76dea181257b93b68fd2ff2",
+      "skillPath": "skills/game-engines/roblox/scenario-roblox-networking/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-roblox-performance": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "684cb85a52e9374184f5631adba3c5c745dc2fdc7af944f9a17d057d8548f58c",
+      "skillPath": "skills/game-engines/roblox/scenario-roblox-performance/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-roblox-tooling": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "3871acafd66e042da4072d8fa1062925b534659b23d29dfcb2acf56977d3ec4c",
+      "skillPath": "skills/game-engines/roblox/scenario-roblox-tooling/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-roblox-ui": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "99066b9a6f709a99a15335c90f55af02fed53d07edd181ff55922ae3e0af0913",
+      "skillPath": "skills/game-engines/roblox/scenario-roblox-ui/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-roblox-vfx-audio": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "3708c0a6d58ef3fd2719765b369e46da1b86a69090968b2006d3335256591f18",
+      "skillPath": "skills/game-engines/roblox/scenario-roblox-vfx-audio/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-rodin": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "b7c9a53f678f317f46cc96c3991830e9b0cf30b22ef41c60b588550b1caeda7b",
+      "skillPath": "skills/scenario-rodin/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-runway": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "ab6404f44172cb4173aafddb03a5939ebd05531e38b43b6882b6e49ca37cc043",
+      "skillPath": "skills/scenario-runway/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-seedance": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "5e499d23cbec1d46db300bd83811e767685a6352de2772ed2ed389f0486bf029",
+      "skillPath": "skills/scenario-seedance/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-seedance-drafts": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "538a83916bf969cbc708ba84d0c6d2e53a2b4eaea314d1f1e0a681da2d4f3633",
+      "skillPath": "skills/scenario-seedance-drafts/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-seedance-music-video": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "030ff334af7c2aaf80d9a0a3b97e04113d125438c70ea3c3477aa7a76be5bd3a",
+      "skillPath": "skills/scenario-seedance-music-video/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-seedance-storyboard": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "281bbbca99379ef257af65005799f757c5accd8ab614c96652032f550e2a0809",
+      "skillPath": "skills/scenario-seedance-storyboard/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-seedream": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "847fa4979cc1c01612b64ed6f2c4cd32bd2be66ecb9a635d1d561e5af7288eb0",
+      "skillPath": "skills/scenario-seedream/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-side-view-game-kit": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "6135fff1db8cd7ff82ac31cea0726eaa861fabaef89247fb613aa12e07d38167",
+      "skillPath": "skills/scenario-side-view-game-kit/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-skyboxes": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "d93eddd87b2aab2cfc787d24b6fd55eba50d94643440af189143b648cdb7c12b",
+      "skillPath": "skills/scenario-skyboxes/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-sonilo": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "cb9bff8b08bbd67b84a79921de9749c417c3317b7995e0a39065daa38191c25d",
+      "skillPath": "skills/scenario-sonilo/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-sparc3d": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "a2ab836f9a8cddac8776e2a961ee55e9def8a440b7b2b74e52e039b59ef46eeb",
+      "skillPath": "skills/scenario-sparc3d/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-sprite-animation": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "fb552b87d41b3be6fd48bb590a91135f70317848bc225ad41eb0403ef4efc963",
+      "skillPath": "skills/scenario-sprite-animation/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-storyboards": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "9f1e32e5bd72705503efb1257de45b463b14fcf538a5622a29c383a492aa866a",
+      "skillPath": "skills/scenario-storyboards/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-task-tracking": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "001f352ef9bf7f5a15f781e7d5796f9cb5a47c7902e9ec92166da1009f8c4ca7",
+      "skillPath": "skills/scenario-task-tracking/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-team-admin": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "de28f8bdb0a87d7e5c0fea00831a0a7536ff217817aef6f63fc469d01169bf79",
+      "skillPath": "skills/scenario-team-admin/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-text-overlay": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "8d499ff5f5d1647c7610b51e967be8d3ea66dba02583912d1955aa9bb14b7f66",
+      "skillPath": "skills/scenario-text-overlay/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-textures": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "1331348432fafd457dded79900b2b25d324872f465d292c34b3314384aced15d",
+      "skillPath": "skills/scenario-textures/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-thumbnails": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "26387885c16a9b4ef09b548933f620ac2b16226cf8b5aa13b867bd07294624c6",
+      "skillPath": "skills/scenario-thumbnails/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-ugc": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "a827646f57273335e5832395f68f7adbc795d628df478cb4d4629d8aa19bfb50",
+      "skillPath": "skills/scenario-ugc/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unity-2d": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "b71c7684ee68209e135c1e8ca8f40f26afe9774ce2d8e593552154e7594df013",
+      "skillPath": "skills/game-engines/unity/scenario-unity-2d/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unity-animation": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "8e4963c3cc67ab37c7c27458743e59e158dde0f9ed73b6a19e68c853ea01bea2",
+      "skillPath": "skills/game-engines/unity/scenario-unity-animation/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unity-architecture": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "1becf292cec83896e83fcf1cb039abc87700a8607343945dd5a787c1d627fe0c",
+      "skillPath": "skills/game-engines/unity/scenario-unity-architecture/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unity-expert": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "ffd8a8ecbc17082f5de9d014be26d725423bf2a0381fac5ea4cb0567a576f76c",
+      "skillPath": "skills/game-engines/unity/scenario-unity-expert/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unity-gameplay": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "8f91c114a39dabda674793d0c0da32d5ba5fffdffb757bbc45c7847f6d470e50",
+      "skillPath": "skills/game-engines/unity/scenario-unity-gameplay/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unity-mobile": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "2a8ade81f704feafcebb48a39499a63011ef6f49144eabc309ae22594923a311",
+      "skillPath": "skills/game-engines/unity/scenario-unity-mobile/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unity-performance": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "604862bbff7550df1ade441fdc16de222679ec9c12d3716a1644a00ebc63c48a",
+      "skillPath": "skills/game-engines/unity/scenario-unity-performance/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unity-pipeline-automation": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "335aa38961e360b36ff1267c8a101e57e8c7832623aaa5950b6ed8e1a72fd283",
+      "skillPath": "skills/game-engines/unity/scenario-unity-pipeline-automation/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unity-rendering-lighting": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "183594b25cba2aecceaa4dfabde6dd4079d8b84af008826c216613e12c21ca28",
+      "skillPath": "skills/game-engines/unity/scenario-unity-rendering-lighting/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unity-shaders": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "0a3a8f801fe31f6f618c59c3468c5a8d69cb236b2ddbd46ec69ba5d8694d03d3",
+      "skillPath": "skills/game-engines/unity/scenario-unity-shaders/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unity-ui": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "4211fc2eaaa4cd0273c452e6bb97f893de679d8b658bfc1c2b9bfca0ee1c8fd7",
+      "skillPath": "skills/game-engines/unity/scenario-unity-ui/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unity-vfx": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "bb186e7426765086eb1b3452ed0336a75732d8be65f46e68cd40207f64dbf41f",
+      "skillPath": "skills/game-engines/unity/scenario-unity-vfx/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unity-web": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "6e00cb35d2524e153666409321d2e6927d22892c4de136275cd591f4e7296c4d",
+      "skillPath": "skills/game-engines/unity/scenario-unity-web/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unity-world-building": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "ed7701d3b403208fb88056afb19acba41afb2db94a6f7587b7dc3588e4f848ff",
+      "skillPath": "skills/game-engines/unity/scenario-unity-world-building/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unreal-animation": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "916539e77e67714bf0ec59c5a706c273835ca813025d11e47ed7640e35fdb8f1",
+      "skillPath": "skills/game-engines/unreal/scenario-unreal-animation/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unreal-cinematics": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "8643237c23da771cc1ac54eb7879aeb0910f6a3bafbee92ed8e6028ce315139d",
+      "skillPath": "skills/game-engines/unreal/scenario-unreal-cinematics/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unreal-expert": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "db2864b1ad3383f53c4a6d686b521929da97461f85cb344eeba479c012d92062",
+      "skillPath": "skills/game-engines/unreal/scenario-unreal-expert/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unreal-gameplay": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "45ecf2f2c944bb4dd83b0470670ea99ca6394c4f2cce0d2a244e72d9d3e655c5",
+      "skillPath": "skills/game-engines/unreal/scenario-unreal-gameplay/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unreal-lighting-rendering": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "b2f7aaba652d01da05d189a9d22e3606182089ef8914948c501cf49abc92c70a",
+      "skillPath": "skills/game-engines/unreal/scenario-unreal-lighting-rendering/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unreal-materials": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "d0be03270381888b6713013b94c5bd7ce19966dca76fa5b2a560a7d3d4247578",
+      "skillPath": "skills/game-engines/unreal/scenario-unreal-materials/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unreal-performance": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "28af0e26430fe5d88fc417b367cb395b1dcc538538202403b4b26480ad24ff4c",
+      "skillPath": "skills/game-engines/unreal/scenario-unreal-performance/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unreal-pipeline-automation": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "17329b8eded3945cef32b8c0466fcec7ab55cb7c0e79fdd2908cad766809e169",
+      "skillPath": "skills/game-engines/unreal/scenario-unreal-pipeline-automation/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unreal-vfx": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "c87c6b1fb1cd9043e311327cea1d7fb71075ac9ab08a47240029a6e5e506f3f1",
+      "skillPath": "skills/game-engines/unreal/scenario-unreal-vfx/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-unreal-world-building": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "74da244ca7173d174d8c1c53e1d7714476897364376cf27e987797a02c3eb91a",
+      "skillPath": "skills/game-engines/unreal/scenario-unreal-world-building/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-veo": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "87baccb724466859be647352a573676b82c865045b59ab3356d7249f58295e8a",
+      "skillPath": "skills/scenario-veo/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-video": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "3e6d4e977f02f9a6923f7c81fd7ae342fdc4bf3d2e65d6c6f8cea1cd7c110463",
+      "skillPath": "skills/scenario-video/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-video-ads": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "01f170ad9a6eaa67b2b26db4309d7fb4b4363a9cd99f42b34ab0a5444ff60965",
+      "skillPath": "skills/scenario-video-ads/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-video-assembly": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "98cd27f70771c411a8ff0b73db3ba6835fe8e8a7315c759eef12b5998e424950",
+      "skillPath": "skills/scenario-video-assembly/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-video-color-grade": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "971e2976a3d355c35d117d8121d422c883f41cc3825602aa7e4dfdd242f342c2",
+      "skillPath": "skills/scenario-video-color-grade/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-video-editing": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "7bd73f7136b9273f6a21133ccc0c56f093b1d163c46b26db02dc92eba2ff04af",
+      "skillPath": "skills/scenario-video-editing/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-video-to-motion": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "ea26f2535064cf6aab574572340fb9232eaa6c6c6d27a228c651c6b7c99a5508",
+      "skillPath": "skills/scenario-video-to-motion/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-vidu": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "8fe40773ebc091d4e4e535a346bafd54cd0a628c6be8f9d3863e3a2dc44f8840",
+      "skillPath": "skills/scenario-vidu/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-walkable-room": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "ca7079a9bbf2f4f694bd04f772ecfee37d158a5f3e4eff9959dc1ba23b9e0641",
+      "skillPath": "skills/scenario-walkable-room/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-wan": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "9a872c0128d728916aa11a1201e0a98b1db543dd051ae5a44c10e0e655675911",
+      "skillPath": "skills/scenario-wan/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-workflow-authoring": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "811ad71acbd697f1a5c34eb2feeefa6b35ad93bf0fc33d7d1e88b834f9889021",
+      "skillPath": "skills/scenario-workflow-authoring/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-workflows": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "d9528e5b989373ec130ffb6c06d5e9ccf8828ea5ac1d6347707aa72855bdf8e0",
+      "skillPath": "skills/scenario-workflows/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-zbrush-automation": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "65953c363ede536eaccab97cad027b1d4ee56ad3f6e18a924e02715d97958542",
+      "skillPath": "skills/dcc/zbrush/scenario-zbrush-automation/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-zbrush-character-creature": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "599033373a3e24014d97e77cb85b6ee34a34ce2278d9fd5f4b94b3037fa6f3a4",
+      "skillPath": "skills/dcc/zbrush/scenario-zbrush-character-creature/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-zbrush-expert": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "1826be8bfcbeb9dc5edf6f87a1e3b1e906fab0f3a9525d0918fb35da0a67b966",
+      "skillPath": "skills/dcc/zbrush/scenario-zbrush-expert/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-zbrush-hard-surface": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "ddc27d42643ef1d43878c91a7cca79764e4a65f0d4c672c1117d8890bf52b406",
+      "skillPath": "skills/dcc/zbrush/scenario-zbrush-hard-surface/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-zbrush-paint-render": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "ba283a05c805bfd3801cc32c277ecd32c28ac61489d35a0ef296506244e37f60",
+      "skillPath": "skills/dcc/zbrush/scenario-zbrush-paint-render/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-zbrush-pose-print": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "e02e73e068c9359721c94361f9c3e6f63d90b244cbcbac88a64f02c59f350136",
+      "skillPath": "skills/dcc/zbrush/scenario-zbrush-pose-print/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-zbrush-retopology-export": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "eea45bf8f58fd231790b2b2a0bbab3f2e5d6353bd406b07ffee7ce4c7c8b8102",
+      "skillPath": "skills/dcc/zbrush/scenario-zbrush-retopology-export/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-zbrush-sculpting": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "8f499547414a2bbf6ec6c8726af7aa01a6a16c5f94a36ea709f62cfb7ebca970",
+      "skillPath": "skills/dcc/zbrush/scenario-zbrush-sculpting/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scenario-zbrush-stylized": {
+      "commit": "ba5474f9524b504f77834029e88bc6eac863325d",
+      "computedHash": "28f8a58fdf6525f16a81d2aa0c861da33cca0512f2fa0bb2070afb14aa1c8ec6",
+      "skillPath": "skills/dcc/zbrush/scenario-zbrush-stylized/SKILL.md",
+      "source": "scenario-labs/skills",
+      "sourceType": "github"
+    },
+    "scene-recast-video": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "aa71b7e5c7a8f1876e19734ecb43723c051124c45945567890a8fee0d13775fb",
+      "skillPath": "scene-recast-video/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "short-form-ffmpeg-cookbook": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "4061f20f1cc94aad3b3b8831e9e7ebd3c53dc63d9982932473dfdd2fa2638e79",
+      "skillPath": "short-form-ffmpeg-cookbook/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "social-overlays": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "32bf2b497c5e5b47c12f24d7ae40355dde865fe5a907a85e90efeb245f347be7",
+      "skillPath": "social-overlays/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "stickman-video": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "260b55dce2c6230e91753017758e215932df23812fbc8ed400f6232dae200403",
+      "skillPath": "stickman-video/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "storyboard": {
+      "commit": "a37bbabef6f7d417f1ea05ab2083e0d7b94e16f4",
+      "computedHash": "d2d16924bc8254d347e99c91a388c965f2dc18e1a01e896c50593cf1268333f3",
+      "skillPath": "SKILL.md",
+      "source": "matt-j-penny/storyboard",
+      "sourceType": "github"
+    },
+    "threejs-animatic": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "2baa78c4e8261ab0f0119ed78e4db10e4095ded57da1dc2665a60e2dcf11ec55",
+      "skillPath": "threejs-animatic/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "threejs-animation": {
+      "commit": "0e181866f095b5f06d005133876e926515390d95",
+      "computedHash": "2686d953e17a59121254760b34b3af59c861a29fac28cd5f40f9b054e916ccfb",
+      "skillPath": "skills/threejs-animation/SKILL.md",
+      "source": "CloudAI-X/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-asset-pipeline": {
+      "commit": "0e181866f095b5f06d005133876e926515390d95",
+      "computedHash": "9187f3f4ccb4961ed13a903a351e8acc84fd3a8fb270d303b38d88f951f4797e",
+      "skillPath": "skills/threejs-asset-pipeline/SKILL.md",
+      "source": "CloudAI-X/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-fundamentals": {
+      "commit": "0e181866f095b5f06d005133876e926515390d95",
+      "computedHash": "268a79c9d3f35bd7deffc65293f4bd1bcc141b496c69b0f67e9886fc28def4b2",
+      "skillPath": "skills/threejs-fundamentals/SKILL.md",
+      "source": "CloudAI-X/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-geometry": {
+      "commit": "0e181866f095b5f06d005133876e926515390d95",
+      "computedHash": "4762a54ba7a32357b80135b0c33cca56cccfb708c1e23d2f8aabd3bd8acc8a95",
+      "skillPath": "skills/threejs-geometry/SKILL.md",
+      "source": "CloudAI-X/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-interaction": {
+      "commit": "0e181866f095b5f06d005133876e926515390d95",
+      "computedHash": "160f06e61488f74734eaf75ef51e8a55624777e3ffa3d6a0fd4f325813ceff87",
+      "skillPath": "skills/threejs-interaction/SKILL.md",
+      "source": "CloudAI-X/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-lighting": {
+      "commit": "0e181866f095b5f06d005133876e926515390d95",
+      "computedHash": "025264a0e58480fe4a573391d8e7cba119f45ea1a35643a8d938fa44cc8df42e",
+      "skillPath": "skills/threejs-lighting/SKILL.md",
+      "source": "CloudAI-X/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-loaders": {
+      "commit": "0e181866f095b5f06d005133876e926515390d95",
+      "computedHash": "9947526431eff5a4e0b3f813ad1c701daf50cbdfeb3c50d116af697e87e8bdbd",
+      "skillPath": "skills/threejs-loaders/SKILL.md",
+      "source": "CloudAI-X/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-materials": {
+      "commit": "0e181866f095b5f06d005133876e926515390d95",
+      "computedHash": "138b23dd0b365bc6ee2f20eebcf1fcfb426b6acaeeda18c57c88039f8628d9aa",
+      "skillPath": "skills/threejs-materials/SKILL.md",
+      "source": "CloudAI-X/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-performance": {
+      "commit": "0e181866f095b5f06d005133876e926515390d95",
+      "computedHash": "edc078cf2cb729eb4a808ee3c202f4bdbda40a0beb6e34f2cf7b1f5003f11783",
+      "skillPath": "skills/threejs-performance/SKILL.md",
+      "source": "CloudAI-X/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-postprocessing": {
+      "commit": "0e181866f095b5f06d005133876e926515390d95",
+      "computedHash": "d64cfe3bd54fe32a7267aa833bdfb320504747576ddc96500e44767792720e86",
+      "skillPath": "skills/threejs-postprocessing/SKILL.md",
+      "source": "CloudAI-X/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-react-three-fiber": {
+      "commit": "0e181866f095b5f06d005133876e926515390d95",
+      "computedHash": "68a27f2c540653a732e8339b35a51d135fc26acbd9a4258e02cc301e2290f594",
+      "skillPath": "skills/threejs-react-three-fiber/SKILL.md",
+      "source": "CloudAI-X/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-shaders": {
+      "commit": "0e181866f095b5f06d005133876e926515390d95",
+      "computedHash": "4ba49c86b4233fb1fb4321509fd7baefaf05fa139c6ce6090a8ef5096616f38d",
+      "skillPath": "skills/threejs-shaders/SKILL.md",
+      "source": "CloudAI-X/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-textures": {
+      "commit": "0e181866f095b5f06d005133876e926515390d95",
+      "computedHash": "c9d53239206d8d152de16bfa630760f289616c86c43b47e94599be3b19c32d05",
+      "skillPath": "skills/threejs-textures/SKILL.md",
+      "source": "CloudAI-X/threejs-skills",
+      "sourceType": "github"
+    },
+    "tiktok-shop-video": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "95e3b259b190179ca954abbe05a0224f6085ab7b8171f078a38c475a05bbae18",
+      "skillPath": "tiktok-shop-video/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "title-design": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "38987717461928dbc186b99d46c1c858d05f03a2e7cf0a570879ab268447ee13",
+      "skillPath": "title-design/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "transition-craft": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "c535d3c520d4363220ccbe5248fcecf208f5aa1ab99cf9884206fbc0090c81c1",
+      "skillPath": "transition-craft/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "varg-ad-library-remix": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "8de390286ccbe13dddd27b3c6591df8ebec6ddf367a5b767004643779a933cec",
+      "skillPath": "varg-ad-library-remix/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "varg-ad-localize": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "8ded9ff1478379b62fe4c07f26d696e0ff2b330504585c6ae65c4664d23459ca",
+      "skillPath": "varg-ad-localize/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "varg-ad-variants": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "1434efdf2588b570f1ba4757c3d2ea812fdd89ddad17957959b3c7d48199c10c",
+      "skillPath": "varg-ad-variants/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "varg-ai": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "84fd6e188dba65f2683a1c5f86e4f884fbdae9f7e3697bc7478097f91d95bcfa",
+      "skillPath": "varg-ai/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "varg-birthday-video": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "c99668281a9f527aee6fbcdd2036af2239a476872d98d746b0cc68678c4e75d5",
+      "skillPath": "varg-birthday-video/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "varg-character-absurd": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "d3b05211ddfd12acff4f908b3fe86fa4212b57dd4ccba2ab5c5e9a66e755dd30",
+      "skillPath": "varg-character-absurd/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "varg-character-beautiful-woman": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "c54436fdef48f6f3eef3e0a4f5b416300526562626482fb74425e674cb6b5777",
+      "skillPath": "varg-character-beautiful-woman/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "varg-character-big-guy": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "7f5625a74c59a9f6f77e20a543e23b3f0890057ea4b80bf93f170ac6a1eb3c28",
+      "skillPath": "varg-character-big-guy/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "varg-character-cartoon": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "3f12d011a6a46b4cf8b7230db233761d23eae5c6efaf32dc86e4d0b3ceca06c7",
+      "skillPath": "varg-character-cartoon/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "varg-character-cringe": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "8725a5c105cbea6fcc8d00d32c3ecc4e564989549db0e018429e88e1a9b13b1c",
+      "skillPath": "varg-character-cringe/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "varg-character-design": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "f34d2b770f9bf7cf6e0ad953c97852145d3ade1d171145cbf30b0add7ccefdd8",
+      "skillPath": "varg-character-design/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "varg-character-fitness": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "cb66c829ca4d94afcce3ce76f83250c64bfff856d6c8bace85bf61a264351fc3",
+      "skillPath": "varg-character-fitness/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "varg-character-grandma": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "7a71c14efc01ab3122a04e48e8822309137593fa44ae6388f8fab0ae5b54c499",
+      "skillPath": "varg-character-grandma/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "varg-character-keynote": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "26437520500531b670d9ea785f577b39062cbb0dfc4594eb2a113b046a9e2b2c",
+      "skillPath": "varg-character-keynote/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "varg-consistent-characters": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "7ff6c609c6b851ad65abc5a7eb663705a82855ba80da4c4febe9d759c22b4ae6",
+      "skillPath": "varg-consistent-characters/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "varg-dropship-reel": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "f43f95b18d6d56457ee55c39b78c05528679035fed2befc6a80736ee0810fb9d",
+      "skillPath": "varg-dropship-reel/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "varg-mascot-jingle-ad": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "fb7c1de8a00c62200a7a8b92dd24f6ac781739947df7e7e521c4c1f66a6a760e",
+      "skillPath": "varg-mascot-jingle-ad/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "varg-mockups": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "a3da0591786dcb1ab7e3063e58f044d5923ea28158d59dd2028ae14bddb63385",
+      "skillPath": "varg-mockups/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "varg-music-video": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "0ce51972dff0c77c11ed09ccc9e9ab31dc80ca7a72a53c0823b6a1e5a1c3a0bb",
+      "skillPath": "varg-music-video/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "varg-occasion-video": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "1f763b8bb9cecae6c5400ca39e5001d016f8fe396a1608c96545ef1a40bd8a97",
+      "skillPath": "varg-occasion-video/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "varg-podcast-video": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "29dbbace7043ce4760ded3b3588e4e49968192fa6e11740d0603824ecb2fc7bd",
+      "skillPath": "varg-podcast-video/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "varg-previz": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "b1285ff20d0c7a77029f98c9c3d6ec36faeba813e92f3d96991fcfa9f57f3a25",
+      "skillPath": "varg-previz/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "varg-product-hook": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "a4cd085fd3b622d7157d2b1d7f80a0a4e6870b32274922eea8ad6cb7c334bdf3",
+      "skillPath": "varg-product-hook/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "varg-product-lock": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "8fb43787fc559436a5d15738a1608c292f8572cf3430f8c92620419dc1c99610",
+      "skillPath": "varg-product-lock/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "varg-publish-skill": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "896280531584b188bec72c340d983db4443cce2f86f06e27efe87ed31ba68924",
+      "skillPath": "varg-publish-skill/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "varg-tryon-video": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "66ef3107c630ba22433bc1e71668083306db55219030a29c7af6383f8944f642",
+      "skillPath": "varg-tryon-video/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "varg-unboxing-video": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "8531221a244b73fda8c62d6bf4ccd6105de21b104f915bd523c11f60c33af14f",
+      "skillPath": "varg-unboxing-video/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "varg-video-edit-library": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "36403fab3ec31f1a35cdbebae3da05ea7365651e1374b0107ae9f4e80a86b92c",
+      "skillPath": "varg-video-edit-library/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "varg-video-editing": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "1c733a98645a860e60b7d1e30d4a621c96ebf06d911b5e7b978b2174e0ce15a4",
+      "skillPath": "varg-video-editing/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "varg-video-prompting": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "ad2e096d71cbeed5e7b336d8aeaa3aa2274253dece71de72fe923369a36b931d",
+      "skillPath": "varg-video-prompting/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "video-animate": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "8fcb7dba4056468327f3d7d47b81b3a901d21d4c1061aadde02fbce5c1f4825d",
+      "skillPath": "video-animate/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "video-asset-sources": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "e5445655700b17b59be77687654abcad6781f94370fde6490fdb985078fed709",
+      "skillPath": "video-asset-sources/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "video-moodboard": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "ab7834b064bc47a65ba35404b9d140ab2e2645b9fb3622eb4a4ddca00396fc1c",
+      "skillPath": "video-moodboard/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "video-project-github": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "3d854f9931ac75b3c51ef111fccd1cc22b95ef724327c0e1fdd3168fb59ef16c",
+      "skillPath": "video-project-github/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "video-script": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "10dc85d029f67026c25aae31e6fb9324104bf10937529726634ea93372c272e6",
+      "skillPath": "video-script/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "video-skills": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "6225587b49320e983793f614c1ef762a55b05e6614d3cf430ff677094bbb0cd6",
+      "skillPath": "video-skills/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "video-sound": {
+      "commit": "ea339bfc5daa15682ebc730130180c5384517992",
+      "computedHash": "6df001a1a902418ff360ed6ebb3e85380a12b2488a159b227e64ea099b934f27",
+      "skillPath": "video-sound/SKILL.md",
+      "source": "vargHQ/skills",
+      "sourceType": "github"
+    },
+    "watch": {
+      "commit": "03ceb42f7fa2c4439aca01752118044baabffb8f",
+      "computedHash": "26c7f5055f38651b6da2649506ad34f3d98ade4b540e417acb74efbf3258bf72",
+      "skillPath": "skills/watch/SKILL.md",
+      "source": "bradautomates/claude-video",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

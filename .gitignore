@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+node_modules/
+
+# Projetos e arquivos pesados de mídia gerados localmente
+projects/*
+!projects/.gitkeep
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
