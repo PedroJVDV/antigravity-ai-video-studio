@@ -4,6 +4,10 @@
 
 A **100% local AI video editing studio + multi-agent orchestration** to create, cut, caption, and animate **YouTube, Reels/Shorts/TikTok, tutorials, vlogs, and motion graphics** videos simply by chatting with AI — featuring reference video reverse-engineering, word-level audio synchronization, **HyperFrames / Remotion / Three.js** animations, and on-demand asset generation.
 
+<video src="assets/showcase.mp4" controls width="100%"></video>
+
+*[Watch the presentation video (`assets/showcase.mp4`)](assets/showcase.mp4)*
+
 A **100% local and free** skill pack and workflow (Mac, Windows, and Linux) designed for creators to edit **YouTube videos, vlogs, gameplay, tutorials, Reels/Shorts/TikTok, and motion graphics** — with full visual preview and review in **HyperFrames**.
 
 No subscriptions, no paid APIs required, with a **clean neutral visual style by default** (easy to adapt to your brand or any reference video) and zero complicated timeline tools to learn.
