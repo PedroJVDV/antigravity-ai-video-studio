@@ -1,0 +1,8 @@
+﻿[
+  {
+    "name": "my-page",
+    "fb_page_id": "<FACEBOOK_PAGE_ID>",
+    "fb_page_access_token": "<PAGE_ACCESS_TOKEN - generated locally by meta_setup.py>",
+    "ig_user_id": "<INSTAGRAM_BUSINESS_ACCOUNT_ID>"
+  }
+]
