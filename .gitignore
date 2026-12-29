@@ -15,3 +15,8 @@ projects/*
 
 # Allow README demo media
 !docs/media/*.mp4
+
+# Local credentials (never commit)
+.env
+*.env
+scripts/social/accounts.json
